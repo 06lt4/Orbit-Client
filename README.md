@@ -1,6 +1,6 @@
 <img src="logo.png" alt="" width="80">
 
-# Larp Client
+# Orbit Client
 
 Eigener Launcher für Minecraft: Java Edition unter Windows.
 
