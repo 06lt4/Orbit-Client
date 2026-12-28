@@ -11,7 +11,7 @@ Eigener Launcher für Minecraft: Java Edition unter Windows.
 - Aktualisiert sich selbst
 
 ## Installieren
-1. [Larp-Client.exe herunterladen](../../releases/latest/download/Larp-Client.exe) und öffnen.
+1. [Larp-Client.exe herunterladen](../../releases/latest/download/Orbit-Client.exe) und öffnen.
 2. Falls Windows warnt: „Weitere Informationen“, dann „Trotzdem ausführen“.
 3. Mit dem eigenen Microsoft-Konto anmelden. Du brauchst Minecraft: Java Edition.
 
